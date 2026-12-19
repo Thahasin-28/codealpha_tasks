@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier Frame — Responsive Photography Gallery</title>
+    <meta
+      name="description"
+      content="A curated photography gallery with responsive grid layout, category filtering, and keyboard-accessible lightbox viewer."
+    />
+    <meta property="og:title" content="Atelier Frame — Responsive Photography Gallery" />
+    <meta
+      property="og:description"
+      content="A curated photography gallery with responsive grid layout, category filtering, and keyboard-accessible lightbox viewer."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Editorial serif + clean geometric sans font pairing -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Project stylesheet and vanilla JavaScript -->
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Top navigation bar (3-zone editorial header) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark">Atelier Frame</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#collections" class="nav-link">Collections</a>
+          <a href="#about" class="nav-link">About</a>
+        </nav>
+
+        <button type="button" id="slideshow-btn" class="header-cta">
+          Start Slideshow
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Intro section -->
+      <section class="intro-section container">
+        <p class="intro-kicker">Curated Visual Archive · 2026 Edition</p>
+        <h1 class="intro-title">Light, geometry, and quiet moments across six frames.</h1>
+        <p class="intro-lead">
+          Browse photographs by discipline or select any print to inspect it full screen with keyboard navigation.
+        </p>
+      </section>
+
+      <!-- Filter toolbar & responsive image grid -->
+      <section id="gallery" class="gallery-section container" aria-label="Photography gallery">
+        <div id="collections" class="toolbar">
+          <div class="filter-group" role="group" aria-label="Filter gallery by category">
+            <button type="button" class="filter-btn is-active" data-category="all" aria-pressed="true">
+              All
+            </button>
+            <button type="button" class="filter-btn" data-category="architecture" aria-pressed="false">
+              Architecture
+            </button>
+            <button type="button" class="filter-btn" data-category="nature" aria-pressed="false">
+              Nature
+            </button>
+            <button type="button" class="filter-btn" data-category="portraits" aria-pressed="false">
+              Portraits
+            </button>
+          </div>
+
+          <p id="gallery-count" class="gallery-count" aria-live="polite">
+            Showing 6 photographs
+          </p>
+        </div>
+
+        <!-- Gallery cards are rendered dynamically by script.js -->
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </section>
+
+      <!-- Editorial notes & keyboard tips -->
+      <section id="about" class="about-section container">
+        <div class="about-grid">
+          <div>
+            <h2 class="about-heading">Viewing Notes</h2>
+            <p class="about-copy">
+              Every print is presented at a balanced 4:3 frame ratio with subtle motion on hover. Open any photograph to switch into the distraction-free lightbox viewer.
+            </p>
+          </div>
+          <div>
+            <h2 class="about-heading">Keyboard Controls</h2>
+            <p class="about-copy">
+              Inside the lightbox, press <kbd>ArrowLeft</kbd> or <kbd>ArrowRight</kbd> to step between visible works, and press <kbd>Escape</kbd> or click outside the frame to close.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Atelier Frame</span>
+        <span>Built with semantic HTML, CSS Grid, and vanilla JavaScript</span>
+      </div>
+    </footer>
+
+    <!-- Fullscreen Lightbox Modal -->
+    <div
+      id="lightbox"
+      class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-title"
+      aria-hidden="true"
+    >
+      <div class="lightbox-backdrop" data-close="true"></div>
+
+      <div class="lightbox-dialog">
+        <div class="lightbox-topbar">
+          <span id="lightbox-counter" class="lightbox-counter">01 / 06</span>
+          <button
+            type="button"
+            id="lightbox-close"
+            class="lightbox-icon-btn"
+            aria-label="Close lightbox"
+          >
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+
+        <div class="lightbox-stage">
+          <button
+            type="button"
+            id="lightbox-prev"
+            class="lightbox-nav-btn lightbox-prev"
+            aria-label="Previous photograph"
+          >
+            <span aria-hidden="true">&#8249;</span>
+          </button>
+
+          <figure class="lightbox-figure">
+            <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+            <figcaption class="lightbox-caption">
+              <h2 id="lightbox-title" class="lightbox-title"></h2>
+              <p id="lightbox-meta" class="lightbox-meta"></p>
+            </figcaption>
+          </figure>
+
+          <button
+            type="button"
+            id="lightbox-next"
+            class="lightbox-nav-btn lightbox-next"
+            aria-label="Next photograph"
+          >
+            <span aria-hidden="true">&#8250;</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
