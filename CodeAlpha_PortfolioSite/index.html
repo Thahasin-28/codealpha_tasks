@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>N. Peersha Thahasin — Frontend Development Intern</title>
+    <meta
+      name="description"
+      content="Personal portfolio of N. Peersha Thahasin, Frontend Development Intern, showcasing background, skills, projects, resume, and contact details."
+    />
+    <meta property="og:title" content="N. Peersha Thahasin — Frontend Development Intern" />
+    <meta
+      property="og:description"
+      content="Personal portfolio of N. Peersha Thahasin, Frontend Development Intern, showcasing background, skills, projects, resume, and contact details."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Clean Google Fonts pairing (falls back gracefully to system fonts offline) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Exact stylesheet filename required -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Accessibility skip link for keyboard users -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Top Navigation Bar (3-zone structure: Brand, Links, Primary Action) -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand-name" href="#top">N. Peersha Thahasin</a>
+
+        <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#skills">Skills</a></li>
+            <li><a class="nav-link" href="#projects">Projects</a></li>
+            <li><a class="nav-link" href="#resume">Resume</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a class="btn btn-primary btn-sm header-cta" href="#contact">Get in Touch</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Toggle navigation menu"
+          >
+            <span class="menu-icon" aria-hidden="true">
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <nav aria-label="Mobile navigation">
+          <ul class="mobile-nav-list">
+            <li><a class="mobile-nav-link" href="#about">About Me</a></li>
+            <li><a class="mobile-nav-link" href="#skills">Skills</a></li>
+            <li><a class="mobile-nav-link" href="#projects">Projects</a></li>
+            <li><a class="mobile-nav-link" href="#resume">Resume</a></li>
+            <li><a class="mobile-nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Live region for helpful placeholder link feedback and clipboard confirmation -->
+    <div
+      class="toast-banner"
+      id="status-banner"
+      role="status"
+      aria-live="polite"
+      hidden
+    >
+      <p id="status-banner-text"></p>
+      <button
+        type="button"
+        class="toast-close"
+        id="status-banner-close"
+        aria-label="Dismiss notice"
+      >
+        &times;
+      </button>
+    </div>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Portfolio · [Your Location]</p>
+            <h1 class="hero-title">
+              Hello, I&rsquo;m N. Peersha Thahasin.<br />
+              Frontend Development Intern
+            </h1>
+            <p class="hero-lead">
+              [Write a short two-sentence introduction about your focus, what you
+              enjoy building or studying, and what kind of opportunities you are
+              looking for.]
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View Projects</a>
+              <a class="btn btn-secondary" href="#resume">Resume</a>
+            </div>
+          </div>
+
+          <aside class="hero-summary-card" aria-label="Profile overview">
+            <div class="summary-avatar" aria-hidden="true">
+              <span>NP</span>
+            </div>
+            <dl class="summary-details">
+              <div class="summary-row">
+                <dt>Name</dt>
+                <dd>N. Peersha Thahasin</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Focus</dt>
+                <dd>[Your Specialty or Major]</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Location</dt>
+                <dd>[City, Country]</dd>
+              </div>
+              <div class="summary-row">
+                <dt>Status</dt>
+                <dd>[Current Availability or Role]</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Section 01: About Me -->
+      <section class="section" id="about" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <p class="section-index">01. About Me</p>
+            <h2 class="section-title">[A short heading about your story]</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-prose">
+              <p>
+                [Add your background here. Share what got you interested in
+                your field, what you are currently working on, or what you are
+                studying.]
+              </p>
+              <p>
+                [Add a second paragraph highlighting your approach to problem
+                solving, collaboration, or personal interests outside of work
+                and study.]
+              </p>
+            </div>
+
+            <div class="about-highlights">
+              <div class="highlight-block">
+                <h3 class="highlight-heading">Education</h3>
+                <p class="highlight-text">
+                  [Your School, Degree, or Program &middot; Graduation Year]
+                </p>
+              </div>
+              <div class="highlight-block">
+                <h3 class="highlight-heading">Currently Exploring</h3>
+                <p class="highlight-text">
+                  [Topic, technology, or craft you are learning right now]
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 02: Skills -->
+      <section class="section section-surface" id="skills" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <p class="section-index">02. Skills</p>
+            <h2 class="section-title">Capabilities &amp; Tools</h2>
+            <p class="section-subtitle">
+              [Replace the placeholders below with your own technical and
+              creative skills.]
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3 class="skill-group-title">Core Frontend</h3>
+              <ul class="skill-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">[Skill Category 2]</h3>
+              <ul class="skill-list">
+                <li>[Add your skill here]</li>
+                <li>[Add your skill here]</li>
+                <li>[Add your skill here]</li>
+                <li>[Add your skill here]</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">[Skill Category 3]</h3>
+              <ul class="skill-list">
+                <li>[Add your skill here]</li>
+                <li>[Add your skill here]</li>
+                <li>[Add your skill here]</li>
+                <li>[Add your skill here]</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 03: Projects -->
+      <section class="section" id="projects" data-reveal>
+        <div class="container">
+          <div class="section-header">
+            <p class="section-index">03. Projects</p>
+            <h2 class="section-title">Selected Work</h2>
+            <p class="section-subtitle">
+              A selection of frontend projects built with HTML, CSS, and
+              JavaScript.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project Card 1 -->
+            <article class="project-card">
+              <div class="project-meta">
+                <span>Project 01</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>Frontend</span>
+              </div>
+              <h3 class="project-title">Image Gallery</h3>
+              <p class="project-description">
+                A responsive photo gallery with category filters and a lightbox
+                for viewing and navigating photos.
+              </p>
+              <p class="project-tools">
+                HTML <span aria-hidden="true">&middot;</span> CSS
+                <span aria-hidden="true">&middot;</span> JavaScript
+              </p>
+              <div class="project-footer">
+                <a
+                  class="btn btn-secondary btn-sm"
+                  href="https://github.com/Thahasin-28/CodeAlpha_ImageGallery"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>View on GitHub</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project Card 2 -->
+            <article class="project-card">
+              <div class="project-meta">
+                <span>Project 02</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>Frontend</span>
+              </div>
+              <h3 class="project-title">Calculator</h3>
+              <p class="project-description">
+                A responsive calculator for basic arithmetic, with clear,
+                delete, and keyboard controls.
+              </p>
+              <p class="project-tools">
+                HTML <span aria-hidden="true">&middot;</span> CSS
+                <span aria-hidden="true">&middot;</span> JavaScript
+              </p>
+              <div class="project-footer">
+                <a
+                  class="btn btn-secondary btn-sm"
+                  href="https://github.com/Thahasin-28/CodeAlpha_Calculator"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>View on GitHub</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project Card 3 -->
+            <article class="project-card">
+              <div class="project-meta">
+                <span>Project 03</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>[Year or Category]</span>
+              </div>
+              <h3 class="project-title">[Project Title 3]</h3>
+              <p class="project-description">
+                [Add your project details here. Describe what you built, the
+                problem it addressed, and what you learned.]
+              </p>
+              <p class="project-tools">
+                [Tool 1] <span aria-hidden="true">&middot;</span> [Tool 2]
+                <span aria-hidden="true">&middot;</span> [Tool 3]
+              </p>
+              <div class="project-footer">
+                <!-- Replace href="#placeholder-project-3" with your live URL or GitHub repo -->
+                <a
+                  class="btn btn-secondary btn-sm"
+                  href="#placeholder-project-3"
+                  data-placeholder="true"
+                  data-placeholder-label="Project 3 link (replace href in index.html)"
+                >
+                  <span>View Project</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 04: Resume -->
+      <section class="section section-surface" id="resume" data-reveal>
+        <div class="container">
+          <div class="resume-card">
+            <div class="resume-copy">
+              <p class="section-index">04. Resume</p>
+              <h2 class="section-title">Curriculum Vitae</h2>
+              <p class="resume-description">
+                [Add a brief note about your experience, education, or key
+                qualifications. Put your PDF resume in the same folder as this
+                website and update the link below.]
+              </p>
+              <p class="placeholder-hint">
+                Placeholder instructions: replace
+                <code>href="#placeholder-resume"</code> in
+                <code>index.html</code> with your own file path (for example,
+                <code>href="resume.pdf"</code>).
+              </p>
+            </div>
+
+            <div class="resume-actions">
+              <!-- Replace href="#placeholder-resume" with your actual PDF file path, e.g. href="YourName-Resume.pdf" -->
+              <a
+                class="btn btn-primary"
+                href="#placeholder-resume"
+                data-placeholder="true"
+                data-placeholder-label="Resume file (replace href with your PDF file, e.g. resume.pdf)"
+              >
+                [Download Resume &mdash; Replace Link]
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 05: Contact -->
+      <section class="section" id="contact" data-reveal>
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-intro">
+              <p class="section-index">05. Contact</p>
+              <h2 class="section-title">Let&rsquo;s Connect</h2>
+              <p class="section-subtitle">
+                [Add a welcoming sentence letting visitors know what you are
+                open to, such as internships, freelance projects, or
+                collaborations.]
+              </p>
+
+              <div class="email-box">
+                <span class="contact-label">Email Placeholder</span>
+                <div class="email-row">
+                  <a
+                    class="email-link"
+                    href="mailto:your.email@example.com"
+                    id="contact-email"
+                  >
+                    [your.email@example.com]
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-secondary btn-sm"
+                    id="copy-email-btn"
+                  >
+                    Copy Email
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-panel">
+              <h3 class="social-heading">Social Profiles (Placeholders)</h3>
+              <ul class="social-list">
+                <li>
+                  <!-- Replace href="#placeholder-github" with your real GitHub URL -->
+                  <a
+                    class="social-row"
+                    href="#placeholder-github"
+                    data-placeholder="true"
+                    data-placeholder-label="GitHub profile URL"
+                  >
+                    <span class="social-name">GitHub</span>
+                    <span class="social-handle">[Add your GitHub URL]</span>
+                    <span class="social-arrow" aria-hidden="true">&rarr;</span>
+                  </a>
+                </li>
+                <li>
+                  <!-- Replace href="#placeholder-linkedin" with your real LinkedIn URL -->
+                  <a
+                    class="social-row"
+                    href="#placeholder-linkedin"
+                    data-placeholder="true"
+                    data-placeholder-label="LinkedIn profile URL"
+                  >
+                    <span class="social-name">LinkedIn</span>
+                    <span class="social-handle">[Add your LinkedIn URL]</span>
+                    <span class="social-arrow" aria-hidden="true">&rarr;</span>
+                  </a>
+                </li>
+                <li>
+                  <!-- Replace href="#placeholder-social" with another social or website link -->
+                  <a
+                    class="social-row"
+                    href="#placeholder-social"
+                    data-placeholder="true"
+                    data-placeholder-label="Social or website URL"
+                  >
+                    <span class="social-name">[Other Platform]</span>
+                    <span class="social-handle">[Add your profile URL]</span>
+                    <span class="social-arrow" aria-hidden="true">&rarr;</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> N. Peersha Thahasin. All rights
+          reserved.
+        </p>
+        <a class="footer-top-link" href="#top">Back to top &uarr;</a>
+      </div>
+    </footer>
+
+    <!-- Exact JavaScript filename required -->
+    <script src="script.js" defer></script>
+  </body>
+</html>
